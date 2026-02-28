@@ -1,0 +1,69 @@
+name: tiluxai
+description: TiluxAI - Visualize Before You Lay. AI-powered tile visualization tool.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Networking
+  dio: ^5.4.0
+  web_socket_channel: ^3.0.0
+
+  # Media
+  image_picker: ^1.1.0
+  cached_network_image: ^3.3.0
+  photo_view: ^0.14.0
+  file_picker: ^8.0.0
+
+  # Sharing & Storage
+  share_plus: ^9.0.0
+  path_provider: ^2.1.0
+
+  # UI & Animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.0
+  google_fonts: ^6.2.0
+  shimmer: ^3.0.0
+  gap: ^3.0.1
+  flutter_staggered_grid_view: ^0.7.0
+  dotted_border: ^2.1.0
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.0
+  custom_lint: ^0.6.0
+  riverpod_lint: ^2.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/images/
+  fonts:
+    - family: CormorantGaramond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond-Regular.ttf
+        - asset: assets/fonts/CormorantGaramond-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/CormorantGaramond-SemiBold.ttf
+          weight: 600
